@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login e Cadastro</title>
+<link rel="stylesheet" href="style.css">
+</head> 
+
+<body>
+
+<div class="container">
+
+<!-- LOGIN -->
+<div id="login" class="form-box">
+<h2>Login</h2>
+
+<form>
+<input type="email" placeholder="Email" required>
+<input type="password" placeholder="Senha" required>
+
+<button type="submit">Entrar</button>
+
+<p>Não tem conta? 
+<a href="#" onclick="mostrarCadastro()">Criar conta</a>
+</p>
+
+</form>
+</div>
+
+
+<!-- CADASTRO -->
+<div id="cadastro" class="form-box hidden">
+
+<h2>Cadastro</h2>
+
+<form>
+
+<input type="text" placeholder="Nome completo" required>
+<input type="email" placeholder="Email" required>
+<input type="password" placeholder="Senha" required>
+<input type="password" placeholder="Confirmar senha" required>
+
+<button type="submit">Cadastrar</button>
+
+<p>Já tem conta? 
+<a href="#" onclick="mostrarLogin()">Fazer login</a>
+</p>
+
+</form>
+</div>
+
+</div>
+
+
+<script>
+
+function mostrarCadastro(){
+document.getElementById("login").classList.add("hidden")
+document.getElementById("cadastro").classList.remove("hidden")
+}
+
+function mostrarLogin(){
+document.getElementById("cadastro").classList.add("hidden")
+document.getElementById("login").classList.remove("hidden")
+}
+
+</script>
+
+</body>
+</html>
